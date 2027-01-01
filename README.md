@@ -15,7 +15,7 @@ Hello, I'm lilaoban, working on bioinformatics and Post-GWAS analysis. This repo
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=zoebischuribe-cloud/postgwas-skills&type=Date&cache_bust=2027-01-01T12
+[![Star History Chart](https://api.star-history.com/svg?repos=zoebischuribe-cloud/postgwas-skills&type=Date&cache_bust=2027-01-01T22
 
 ---
 
